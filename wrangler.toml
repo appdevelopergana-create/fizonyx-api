@@ -10,3 +10,4 @@ database_id = "941fd638-66ca-437e-9381-10bfbd6483a3"
 [vars]
 BREVO_SENDER_EMAIL = "bandiganaram@gmail.com"
 GOOGLE_CLIENT_ID = "236487202459-6ffium16rdlcl86o93ki3oft28ub8mqn.apps.googleusercontent.com"
+
